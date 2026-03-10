@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thirukkural - Test Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Tamil:wght@400;600;700;900&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', sans-serif;
+            background: #0f0d1d;
+            color: #e8ddd0;
+            line-height: 1.6;
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        h1 { font-family: 'Noto Serif Tamil', serif; font-size: 3rem; color: #f4a460; margin: 20px 0; }
+        .card { background: rgba(255,255,255,0.05); padding: 20px; border-radius: 12px; margin: 20px 0; border: 1px solid rgba(255,255,255,0.1); }
+        .book-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin: 30px 0; }
+        .book { background: rgba(244, 164, 96, 0.1); padding: 20px; border-radius: 12px; text-align: center; cursor: pointer; }
+        .book:hover { background: rgba(244, 164, 96, 0.2); }
+        .api-test { background: #1a1625; padding: 15px; margin: 15px 0; border-radius: 8px; font-family: monospace; font-size: 12px; overflow-x: auto; }
+        button { background: #f4a460; color: #0f0d1d; border: none; padding: 10px 20px; border-radius: 6px; cursor: pointer; font-weight: bold; }
+        button:hover { background: #ffb84d; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>திருக்குறள் (Thirukkural)</h1>
+        
+        <div class="card">
+            <h2>System Status ✅</h2>
+            <p>Frontend: <strong id="frontend-status">Loading...</strong></p>
+            <p>Backend API: <strong id="backend-status">Loading...</strong></p>
+        </div>
+
+        <div class="card">
+            <h2>The Three Books</h2>
+            <div class="book-grid" id="books-grid">
+                <p>Loading...</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Sample Kural #1</h2>
+            <div id="sample-kural">Loading...</div>
+        </div>
+
+        <div class="card">
+            <h2>All Kurals (API Response)</h2>
+            <button onclick="loadKurals()">Load Kurals</button>
+            <div class="api-test" id="api-response">Click button to load...</div>
+        </div>
+    </div>
+
+    <script>
+        // Check Backend
+        async function checkBackend() {
+            try {
+                const res = await fetch('http://localhost:3000/api/kurals');
+                if (res.ok) {
+                    const data = await res.json();
+                    document.getElementById('backend-status').textContent = `✅ Online (${data.length} kurals)`;
+                    
+                    // Show sample
+                    const kural = data[0];
+                    document.getElementById('sample-kural').innerHTML = `
+                        <p><strong>Number:</strong> ${kural.number}</p>
+                        <p><strong>Tamil:</strong> ${kural.tamil.line1}</p>
+                        <p><strong>English:</strong> ${kural.translations.en}</p>
+                    `;
+
+                    // Show books
+                    const books = [
+                        { name: 'அறத்துப்பால் (Aram)', desc: 'Virtue', count: '380 kurals' },
+                        { name: 'பொருட்பால் (Porul)', desc: 'Wealth', count: '700 kurals' },
+                        { name: 'இன்பத்துப்பால் (Inbam)', desc: 'Love', count: '250 kurals' }
+                    ];
+                    document.getElementById('books-grid').innerHTML = books.map(b => 
+                        `<div class="book"><h3>${b.name}</h3><p>${b.desc}</p><p style="font-size:12px;opacity:0.7;">${b.count}</p></div>`
+                    ).join('');
+                } else {
+                    document.getElementById('backend-status').textContent = '❌ Error: ' + res.status;
+                }
+            } catch (e) {
+                document.getElementById('backend-status').textContent = '❌ Connection failed: ' + e.message;
+            }
+        }
+
+        async function loadKurals() {
+            try {
+                const res = await fetch('http://localhost:3000/api/kurals');
+                const data = await res.json();
+                document.getElementById('api-response').textContent = JSON.stringify(data.slice(0, 2), null, 2);
+            } catch (e) {
+                document.getElementById('api-response').textContent = 'Error: ' + e.message;
+            }
+        }
+
+        // Check Frontend
+        document.getElementById('frontend-status').textContent = '✅ Online';
+
+        // Initialize
+        checkBackend();
+    </script>
+</body>
+</html>

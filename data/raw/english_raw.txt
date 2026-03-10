@@ -1,0 +1,431 @@
+# English Translations - Thirukkural
+# Paste all 1,330 English translations here
+# One translation per line (per kural)
+
+# Kural 1
+As the letter A is the first of all letters, so the eternal God is first in the world.
+
+# Kural 2
+What is the use of learning if one does not worship the good feet of the Omniscient?
+
+# Add remaining translations here...
+1
+Tamil:
+அகர முதல எழுத்ததல்லாம்
+ஆதி பகவன் முதற்றே உலகு
+English:
+As the letter A is the first of all letters,
+so the Eternal God is first in the world.
+2
+Tamil:
+கற்ேதனால் ஆய பயதனன்தகால்
+வாலறிவன் நற்ோள் ததாழாஅர் எனின்
+English:
+What profit have those derived from learning,
+who do not worship the good feet of pure intelligence?
+3
+Tamil:
+மலர்மிசை ஏகினான் மாணடி றைர்ந்தார்
+நிலமிசை நீடுவாழ் வார்
+English:
+Those who attain the revered feet of Him on the lotus,
+shall live long upon the earth.
+4
+Tamil:
+றவண்டுதல் றவண்டாசம இலானடி றைர்ந்தார்க்கு
+யாண்டும் இடும்சப இல
+English:
+To those who reach the feet beyond desire and aversion,
+sorrow will never come.
+5
+Tamil:
+இருள்றைர் இருவிசனயும் றைரா இசேவன்
+தபாருள்றைர் புகழ்புரிந்தார் மாட்டு
+English:
+The two deeds born of darkness will not cling,
+to those who praise the glory of the gracious God.
+6
+Tamil:
+தபாறிவாயில் ஐந்தவித்தான் தபாய்தீர்
+ஒழுக்க தநறிநின்ோர் நீடுவாழ் வார்
+English:
+Those who restrain the five senses without falsehood,
+standing in pure conduct, shall live long.
+7
+Tamil:
+தனக்குவசம இல்லாதான் தாள்றைர்ந்தார்க் கல்லால்
+மனக்கவசல மாற்ேல் அரிது
+English:
+Except for those who cling to the feet of the unequalled One,
+it is hard to remove mental anguish.
+8
+Tamil:
+அேவாழி அந்தணன் தாள்றைர்ந்தார்க் கல்லால்
+பிேவாழி நீந்தல் அரிது
+English:
+Except for those who reach the feet of the righteous Lord,
+it is hard to cross the ocean of birth.
+9
+Tamil:
+றகாளில் தபாறியின் குணமிலறவ
+எண்குணத்தான் தாசை வணங்காத் தசல
+English:
+The head that does not bow to the feet of Him of eight virtues,
+is without the true nature of the senses.
+10
+Tamil:
+பிேவிப் தபருங்கடல் நீந்துவர்
+நீந்தார் இசேவன் அடிறைரா தார்
+English:
+Those who cling to the feet of God cross the ocean of birth,
+others do not.
+11
+Tamil:
+வான்நின்று உலகம் வழங்கி வருதலால்
+தான்அமிழ்தம் என்றுணரற் பாற்று
+English:
+Because rain sustains the world from the sky,
+it is rightly understood as ambrosia.
+12
+Tamil:
+துப்பார்க்குத் துப்பாய துப்பாக்கித்
+துப்பார்க்குத் துப்பாய தூஉம் மசழ
+English:
+Rain gives nourishment to food,
+and itself becomes food to those who eat.
+13
+Tamil:
+விண்இன்று தபாய்ப்பின் விரிநீர்
+வியனுலகத்து உள்நின்று உடற்றும் பசி
+English:
+If the sky fails in its promise,
+hunger will torment even the vast world.
+14
+Tamil:
+ஏரின் உழாஅர் உழவர்
+புயல்என்னும் வாரி வைங்குன்றிக் கால்
+English:
+When the cloud called rain fails,
+farmers will not plough.
+15
+Tamil:
+தகடுப்பதூஉம் தகட்டார்க்குச் ைார்வாய்மற் ோங்றக
+எடுப்பதூஉம் எல்லாம் மசழ
+English:
+Rain destroys and also supports,
+it takes away and likewise restores all things.
+16
+Tamil:
+விசும்பின் துளிவீழின் அல்லால்மற் ோங்றக
+பசும்புல் தசலகாண்பு அரிது
+English:
+Without drops from the sky,
+it is rare to see even green grass.
+17
+Tamil:
+தநடுங்கடலும் தன்நீர்சம குன்றும்
+தடிந்ததழிலி தான்நல்கா தாகின்
+English:
+Even the mighty ocean loses its nature,
+if the beautiful cloud withholds rain.
+18
+Tamil:
+சிேப்தபாடு பூைசன தைல்லாது
+வானம் வேக்குறமல்
+English:
+If the sky withers,
+neither prosperity nor worship will flourish.
+19
+Tamil:
+தானம் தவமிரண்டும் தங்கா
+வானம் வேக்குறமல்
+English:
+If the sky withers,
+charity and austerity will not endure.
+20
+Tamil:
+நீர்இன்று அசமயாது உலதகனின்
+யார்யார்க்கும் வான்இன்று அசமயாது ஒழுக்கு
+English:
+If water fails, the world cannot exist,
+without rain, proper conduct cannot exist.
+21
+Tamil:
+ஒழுக்கத்து நீத்தார் தபருசம
+விழுப்பத்து றவண்டும் பனுவல் துணிவு
+English:
+The greatness of the renunciant,
+is upheld as the highest truth of all texts.
+22
+Tamil:
+துேந்தார் தபருசம துசணக்தகால்
+இேந்தாசர எண்ணிக்தகாள் டற்கு
+English:
+Of what use is the greatness of ascetics,
+if it does not help even in remembering the dead?
+23
+Tamil:
+இருசம வசகததரிந்து ஈண்டேம் பூண்டார்
+தபருசம பிரங்கிற்று உலகு
+English:
+The world shines with the greatness of those,
+who discern dual paths and embrace virtue here.
+24
+Tamil:
+உரதனன்னும் றதாட்டியான் ஓசரந்தும்
+காப்பான் வரதனன்னும் சவப்பிற்கு ஓர் விசத
+English:
+Self-control is the goad guarding the five senses,
+the seed for the storehouse of grace.
+25
+Tamil:
+ஐந்தவித்தான் ஆற்ேல் அகல்விசும்பு
+தான்துணியும் தூய்சமக் கைம்
+English:
+The power of one who restrains the five senses,
+is a pure field vast as the sky.
+26
+Tamil:
+தபாறிவாயில் ஐந்தவித்தான் தபாய்தீர்
+ஒழுக்க தநறிநின்ோர் நீடுவாழ் வார்
+English:
+Those who restrain the five senses without falsehood,
+standing in pure conduct, shall live long.
+27
+Tamil:
+சுசவதயாளி ஊதோசை நாற்ேதமன ஐந்தின்
+வசகததரிவான் கட்றட உலகு
+English:
+Taste, light, touch, sound, and smell,
+the world is bound by one who knows their distinctions.
+28
+Tamil:
+நிசேதமாழி மாந்தர் தபருசம நிலத்து
+மசேதமாழி காட்டி விடும்
+English:
+The greatness of men of measured speech,
+reveals hidden truth upon the earth.
+29
+Tamil:
+குணதமன்னும் குன்றேறி நின்ோர்
+தவகுளி கணறமயும் காத்து
+English:
+Those who stand upon the mountain of virtue,
+restrain anger even for a moment.
+30
+Tamil:
+அந்தணர் என்றபார் அேறவார் மற்தேவ்வுயிர்க்கும்
+தைந்தண்சம பூண்தடாழுக லான்
+English:
+Those called Brahmins are the virtuous,
+who act with compassion toward all beings.
+31
+Tamil:
+சிேப்பீனும் தைல்வமும் ஈனும்
+அேத்தினூஉங்கு ஆக்கம் எவறனா உயிர்க்கு
+English:
+What greater gain can there be for a being,
+than virtue which yields honor and wealth?
+32
+Tamil:
+அேத்தினூஉங்கு ஆக்கமும் இல்சல
+அதசன மேத்தலின் ஊங்கில்சல றகடு
+English:
+There is no gain greater than virtue,
+and no loss greater than forgetting it.
+33
+Tamil:
+ஒல்லும் வசகயான் அேவிசன ஓவாறத
+தைல்லும்வாய் எல்லாஞ் தையல்
+English:
+Perform virtuous deeds in every possible way,
+without ceasing, in every path of action.
+34
+Tamil:
+மனத்துக்கண் மாசிலன் ஆதல்
+அசனத்தேன் ஆகுல நீர பிே
+English:
+Purity of mind is all virtue,
+all else is merely its outward form.
+35
+Tamil:
+அழுக்காறு அவாதவகுளி இன்னாச்தைால்
+நான்கும் இழுக்கா இயன்ேது அேம்
+English:
+Freedom from envy, greed, anger, and harsh speech,
+these four together constitute virtue.
+36
+Tamil:
+அன்ேறிவாம் என்னாது அேஞ்தைய்க
+மற்ேது தபான்றுங்கால் தபான்ோத் துசண
+English:
+Do virtue without saying “later”,
+for when death comes, virtue alone will not perish.
+37
+Tamil:
+அேத்தாறு இதுதவன றவண்டா
+சிவிசக தபாறுத்தாறனாடு ஊர்ந்தான் இசட
+English:
+There is no need to ask what virtue is,
+consider the bearer of the palanquin and the rider.
+38
+Tamil:
+வீழ்நாள் படாஅசம நன்ோற்றின்
+அஃததாருவன் வாழ்நாள் வழியசடக்கும் கல்
+English:
+If one does good without delay,
+it blocks the path of suffering in life.
+39
+Tamil:
+அேத்தான் வருவறத இன்பம்
+மற்தேல்லாம் புேத்த புகழும் இல
+English:
+Pleasure comes only from virtue,
+all else lacks true praise.
+40
+Tamil:
+தையற்பால றதாரும் அேறன
+ஒருவற்கு உயற்பால றதாரும் பழி
+English:
+Virtue alone is what one must do,
+all other actions bring disgrace.
+41
+Tamil:
+இல்வாழ்வான் என்பான் இயல்புசடய
+மூவர்க்கும் நல்லாற்றின் நின்ே துசண
+English:
+The householder who lives rightly,
+is the proper support of the three orders.
+42
+Tamil:
+துேந்தார்க்கும் துவ்வா தவர்க்கும் இேந்தார்க்கும்
+இல்வாழ்வான் என்பான் துசண
+English:
+The householder supports ascetics, the helpless,
+and even the departed.
+43
+Tamil:
+ததன்புலத்தார் ததய்வம் விருந்ததாக்கல்
+தாதனன்ோங்கு ஐம்புலத்தாறு ஓம்பல் தசல
+English:
+Honoring ancestors, gods, guests, and kin,
+protecting these five is the householder’s duty.
+44
+Tamil:
+பழியஞ்சிப் பாத்தூண் உசடத்தாயின்
+வாழ்க்சக வழிதயஞ்ைல் எஞ்ஞான்றும் இல்
+English:
+A life that fears blame and shares food,
+has no end to its noble path.
+45
+Tamil:
+அன்பும் அேனும் உசடத்தாயின்
+இல்வாழ்க்சக பண்பும் பயனும் அது
+English:
+If love and virtue dwell in domestic life,
+it has both excellence and benefit.
+46
+Tamil:
+அேத்தாற்றின் இல்வாழ்க்சக ஆற்றின்
+புேத்தாற்றில் றபாஒய்ப் தபறுவ எவன்
+English:
+If virtue is practiced at home,
+what greater fruit is found elsewhere?
+47
+Tamil:
+இயல்பினான் இல்வாழ்க்சக வாழ்பவன்
+என்பான் முயல்வாருள் எல்லாம் தசல
+English:
+Among all who strive, the foremost is he,
+who lives the household life by nature.
+48
+Tamil:
+ஆற்றின் ஒழுக்கி அேனிழுக்கா
+இல்வாழ்க்சக றநாற்பாரின் றநான்சம உசடத்து
+English:
+A household life conducted in virtue without deviation,
+surpasses even the penance of ascetics.
+49
+Tamil:
+அேதனன்ப் பட்டறத இல்வாழ்க்சக
+அஃதும் பிேன்பழிப்ப தில்லாயின் நன்று
+English:
+Household life itself is virtue,
+if it is free from blaming others.
+50
+Tamil:
+சவயத்துள் வாழ்வாங்கு வாழ்பவன்
+வான்உநற்யும் ததய்வத்துள் சவக்கப் படும்
+English:
+One who lives rightly in the world,
+will be placed among the gods.
+51
+Tamil:
+மசனத்தக்க மாண்புசடயள் ஆகித்தற்
+தகாண்டான் வைத்தக்காள் வாழ்க்சகத் துசண
+English:
+A wife of fitting virtue who preserves honor,
+is the true companion of life.
+52
+Tamil:
+மசனமாட்சி இல்லாள்கண் இல்லாயின்
+வாழ்க்சக எசனமாட்சித் தாயினும் இல்
+English:
+Without excellence in the wife,
+life has no value though rich in other virtues.
+53
+Tamil:
+இல்லததன் இல்லவள் மாண்பானால்
+உள்ைததன் இல்லவள் மாணாக் கசட
+English:
+What is lacking if the wife has excellence?
+What is possessed if she lacks it?
+54
+Tamil:
+தபண்ணின் தபருந்தக்க யாவுை
+கற்தபன்னும் திண்சமஉண் டாகப் தபறின்
+English:
+What greater strength can a woman have,
+than steadfast chastity?
+55
+Tamil:
+ததய்வம் ததாழாஅள் தகாழுநன் ததாழுததழுவாள்
+தபய்தயனப் தபய்யும் மசழ
+English:
+A chaste wife who worships her husband alone,
+will command even the rain to fall.
+56
+Tamil:
+தற்காத்துத் தற்தகாண்டாற் றபணித்
+தசகைான்ே தைாற்காத்துச் றைார்விலாள் தபண்
+English:
+A woman who guards herself, honors her husband,
+speaks with dignity and never falters.
+57
+Tamil:
+சிசேகாக்கும் காப்தபவன் தைய்யும்
+மகளிர் நிசேகாக்கும் காப்றப தசல
+English:
+What use are locks and bars?
+The true protection of women is guarding chastity.
+58
+Tamil:
+தபற்ோற் தபறின்தபறுவர் தபண்டிர்
+தபருஞ்சிேப்புப் புத்றதளிர் வாழும் உலகு
+English:
+Women who attain such virtue,
+gain great honor in the world of the gods.
+59
+Tamil:
+புகழ்புரிந்த இல்லிறலார்க்கு இல்சல
+இகழ்வார்முன் ஏறுறபால் பீடு நசட
+English:
+In homes devoted to virtue,
+there is no ignoble pride before scorners.
+60
+Tamil:
+மங்கலம் என்ப மசனமாட்சி
+மற்ேதன் நன்கலம் நன்மக்கட் றபறு
+English:
+The excellence of the wife is called true prosperity,
+and its finest ornament is virtuous children.
